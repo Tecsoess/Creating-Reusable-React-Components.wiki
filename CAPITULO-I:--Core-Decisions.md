@@ -1,6 +1,6 @@
 [EBOOK ORIGINAL](https://docs.google.com/spreadsheets/d/1rtj1HX7PV5EFgy9IocEVGip9UjxY12R49640sPO64Hc/edit#gid=489800605)
 
-![](https://www2.navicat.com/manual/online_manual/es/navicat/win_manual/img/cover.png)
+![]()
 
 
 [EBOOK](https://www.google.com/url?q=https%3A%2F%2Fwww.facebook.com%2Fgroups%2F524158278321203%2Fpermalink%2F1191397798263911%2F&sa=D&sntz=1&usg=AOvVaw1bK7hB0_H3M-94fDf4Asqm) 
