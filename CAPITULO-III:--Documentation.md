@@ -3,58 +3,58 @@
 ![]()
 
 
- >###  1. Library vs. Standalone
+ >###  1. Documentation Goals
 > * PDF | [VIDEO](https://www.youtube.com/results?search_query=Library+vs.+Standalone+%2B+react) | [DOC](https://es.reactjs.org/docs/getting-started.html) | REPOSITORY | MARKETPLACE
 ***
- >###  2. Environment Option 1: Boilerplate
+ >###  2. Why Generate Documentation?
 > * PDF | [VIDEO](https://www.youtube.com/results?search_query=Boilerplate+%2B+react) | [DOC](https://es.reactjs.org/docs/getting-started.html) | REPOSITORY | MARKETPLACE
 ***
- >###  3. Environment Option 2: Documentation Tool
+ >###  3. Documentation Tools
 > * PDF | [VIDEO](https://www.youtube.com/results?search_query=Documentation+Tool+%2B+react) | [DOC](https://es.reactjs.org/docs/getting-started.html) | REPOSITORY | MARKETPLACE
 ***
- >###  4. Environment Option 3: Custom
+ >###  4. Custom Documentation Generation Approach
 > * PDF | [VIDEO](https://www.youtube.com/results?search_query=Custom+%2B+react) | [DOC](https://es.reactjs.org/docs/getting-started.html/) | REPOSITORY | MARKETPLACE
 ***
- >###  5. Install Node and Git
+ >###  5. Demo: Documentation Framework Setup
 > * PDF | [VIDEO](https://www.youtube.com/results?search_query=Custom+%2B+react) | [DOC](https://es.reactjs.org/docs/getting-started.html) | REPOSITORY | MARKETPLACE
 ***
- >###  6. Demo: Create GitHub Repository
+ >###  6. Demo: Generate Component Metadata
 > * PDF | [VIDEO](https://www.youtube.com/results?search_query=Create+GitHub+Repository+%2B+react) | [DOC](https://es.reactjs.org/docs/getting-started.html) | REPOSITORY | MARKETPLACE
 ***
- >###  7. Demo: Create Project with Create React App
+ >###  7. Demo: npm Scripts
 > * PDF | [VIDEO](https://www.youtube.com/results?search_query=Create+Project+with+Create+React+App+%2B+react) | [DOC](https://es.reactjs.org/docs/getting-started.html) | REPOSITORY | MARKETPLACE
 ***
- >###  8. Demo: Eject Create React App
+ >###  8. Demo: Create HelloWorld Component
 > * PDF | [VIDEO](https://www.youtube.com/results?search_query=Eject+Create+React+App+%2B+react) | [DOC](https://es.reactjs.org/docs/getting-started.html) | REPOSITORY | MARKETPLACE
 ***
 
- >###  9. Library vs. Standalone
+ >###  9. Demo: Create Docs Component
 > * PDF | [VIDEO](https://www.youtube.com/results?search_query=Library+vs.+Standalone+%2B+react) | [DOC](https://es.reactjs.org/docs/getting-started.html) | REPOSITORY | MARKETPLACE
 ***
- >###  10. Environment Option 1: Boilerplate
+ >###  10. Demo: Create Navigation Component
 > * PDF | [VIDEO](https://www.youtube.com/results?search_query=Boilerplate+%2B+react) | [DOC](https://es.reactjs.org/docs/getting-started.html) | REPOSITORY | MARKETPLACE
 ***
- >###  11. Environment Option 2: Documentation Tool
+ >###  11. Demo: Create ComponentPage Component
 > * PDF | [VIDEO](https://www.youtube.com/results?search_query=Documentation+Tool+%2B+react) | [DOC](https://es.reactjs.org/docs/getting-started.html) | REPOSITORY | MARKETPLACE
 ***
- >###  12. Environment Option 3: Custom
+ >###  12. Demo: Create Example Component
 > * PDF | [VIDEO](https://www.youtube.com/results?search_query=Custom+%2B+react) | [DOC](https://es.reactjs.org/docs/getting-started.html/) | REPOSITORY | MARKETPLACE
 ***
- >###  13. Install Node and Git
+ >###  13. Demo: Create Props Component
 > * PDF | [VIDEO](https://www.youtube.com/results?search_query=Custom+%2B+react) | [DOC](https://es.reactjs.org/docs/getting-started.html) | REPOSITORY | MARKETPLACE
 ***
- >###  14. Demo: Create GitHub Repository
+ >###  14. Demo: Enhance HelloWorld with Comments
 > * PDF | [VIDEO](https://www.youtube.com/results?search_query=Create+GitHub+Repository+%2B+react) | [DOC](https://es.reactjs.org/docs/getting-started.html) | REPOSITORY | MARKETPLACE
 ***
- >###  15. Demo: Create Project with Create React App
+ >###  15. Demo: Webpack Alias
 > * PDF | [VIDEO](https://www.youtube.com/results?search_query=Create+Project+with+Create+React+App+%2B+react) | [DOC](https://es.reactjs.org/docs/getting-started.html) | REPOSITORY | MARKETPLACE
 ***
- >###  16. Demo: Eject Create React App
+ >###  16. Syntax Highlighting
 > * PDF | [VIDEO](https://www.youtube.com/results?search_query=Eject+Create+React+App+%2B+react) | [DOC](https://es.reactjs.org/docs/getting-started.html) | REPOSITORY | MARKETPLACE
 ***
- >###  17. Demo: Create Project with Create React App
+ >###  17. Demo: Syntax Highlighting
 > * PDF | [VIDEO](https://www.youtube.com/results?search_query=Create+Project+with+Create+React+App+%2B+react) | [DOC](https://es.reactjs.org/docs/getting-started.html) | REPOSITORY | MARKETPLACE
 ***
- >###  18. Demo: Eject Create React App
+ >###  18. Potential Enhancements
 > * PDF | [VIDEO](https://www.youtube.com/results?search_query=Eject+Create+React+App+%2B+react) | [DOC](https://es.reactjs.org/docs/getting-started.html) | REPOSITORY | MARKETPLACE
 ***
