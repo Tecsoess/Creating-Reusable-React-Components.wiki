@@ -4,33 +4,33 @@
 
 
  >###  1. What's an Atom?
-> * PDF | [VIDEO](https://www.youtube.com/results?search_query=Avoid+Weak+Elements+%2B+react) | [DOC](https://es.reactjs.org/docs/getting-started.html) | REPOSITORY | MARKETPLACE
+> * PDF | [VIDEO](https://www.youtube.com/results?search_query=What%27s+an+Atom%3F+%2B+react) | [DOC](https://es.reactjs.org/docs/getting-started.html) | REPOSITORY | MARKETPLACE
 ***
  >###  2. Decision 1: Wrap HTML Primitives?
-> * PDF | [VIDEO](https://www.youtube.com/results?search_query=Declare+PropTypes+%2B+react) | [DOC](https://es.reactjs.org/docs/getting-started.html) | REPOSITORY | MARKETPLACE
+> * PDF | [VIDEO](https://www.youtube.com/results?search_query=Wrap+HTML+Primitives%3F+%2B+react) | [DOC](https://es.reactjs.org/docs/getting-started.html) | REPOSITORY | MARKETPLACE
 ***
  >###  3. Decision 2: Folder Structure
-> * PDF | [VIDEO](https://www.youtube.com/results?search_query=Don%E2%80%99t+Hard+Code+HTML+IDs+%2B+react) | [DOC](https://es.reactjs.org/docs/getting-started.html) | REPOSITORY | MARKETPLACE
+> * PDF | [VIDEO](https://www.youtube.com/results?search_query=Folder+Structure+%2B+react) | [DOC](https://es.reactjs.org/docs/getting-started.html) | REPOSITORY | MARKETPLACE
 ***
  >###  4. Tip 1: Honor the Native API
-> * PDF | [VIDEO](https://www.youtube.com/results?search_query=Declare+Logical+Defaults+%2B+react) | [DOC](https://es.reactjs.org/docs/getting-started.html/) | REPOSITORY | MARKETPLACE
+> * PDF | [VIDEO](https://www.youtube.com/results?search_query=Honor+the+Native+API+%2B+react) | [DOC](https://es.reactjs.org/docs/getting-started.html/) | REPOSITORY | MARKETPLACE
 ***
  >###  5. Tip 2: Pass Props via Spread
-> * PDF | [VIDEO](https://www.youtube.com/results?search_query=Consider+Accessibility+%2B+react) | [DOC](https://es.reactjs.org/docs/getting-started.html) | REPOSITORY | MARKETPLACE
+> * PDF | [VIDEO](https://www.youtube.com/results?search_query=Pass+Props+via+Spread+%2B+react) | [DOC](https://es.reactjs.org/docs/getting-started.html) | REPOSITORY | MARKETPLACE
 ***
  >###  6. Tip 3: Use Spread with Destructuring
-> * PDF | [VIDEO](https://www.youtube.com/results?search_query=Consider+Configuration+Objects+%2B+react) | [DOC](https://es.reactjs.org/docs/getting-started.html) | REPOSITORY | MARKETPLACE
+> * PDF | [VIDEO](https://www.youtube.com/results?search_query=Use+Spread+with+Destructuring++%2B+react) | [DOC](https://es.reactjs.org/docs/getting-started.html) | REPOSITORY | MARKETPLACE
 ***
  >###  7. Tip 4: Create Formatting Components
-> * PDF | [VIDEO](https://www.youtube.com/results?search_query=Consider+Server-side+Rendering++%2B+react) | [DOC](https://es.reactjs.org/docs/getting-started.html) | REPOSITORY | MARKETPLACE
+> * PDF | [VIDEO](https://www.youtube.com/results?search_query=Create+Formatting+Components+%2B+react) | [DOC](https://es.reactjs.org/docs/getting-started.html) | REPOSITORY | MARKETPLACE
 ***
  >###  8. Demo: ProgressBar Atom
-> * PDF | [VIDEO](https://www.youtube.com/results?search_query=Honor+the+Single+Responsibility+Principle+%2B+react) | [DOC](https://es.reactjs.org/docs/getting-started.html) | REPOSITORY | MARKETPLACE
+> * PDF | [VIDEO](https://www.youtube.com/results?search_query=ProgressBar+Atom+%2B+react) | [DOC](https://es.reactjs.org/docs/getting-started.html) | REPOSITORY | MARKETPLACE
 ***
 
  >###  9. Demo: Label Atom
-> * PDF | [VIDEO](https://www.youtube.com/results?search_query=What+Is+Atomic+Design%3F+%2B+react) | [DOC](https://es.reactjs.org/docs/getting-started.html) | REPOSITORY | MARKETPLACE
+> * PDF | [VIDEO](https://www.youtube.com/results?search_query=Label+Atom+%2B+react) | [DOC](https://es.reactjs.org/docs/getting-started.html) | REPOSITORY | MARKETPLACE
 ***
  >###  10. Demo: Icon Atom
-> * PDF | [VIDEO](https://www.youtube.com/results?search_query=Why+Atomic+Design%3F+%2B+react) | [DOC](https://es.reactjs.org/docs/getting-started.html) | REPOSITORY | MARKETPLACE
+> * PDF | [VIDEO](https://www.youtube.com/results?search_query=Icon+Atom+%2B+react) | [DOC](https://es.reactjs.org/docs/getting-started.html) | REPOSITORY | MARKETPLACE
 ***
